@@ -1,0 +1,13 @@
+insightface
+onnxruntime
+opencv-python
+numpy
+pillow
+torch
+torchvision
+huggingface_hub
+safetensors
+transformers
+timm
+einops
+omegaconf

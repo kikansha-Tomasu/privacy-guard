@@ -1,0 +1,27 @@
+# Sensitive biometric data & logs (NEVER commit)
+owner_faces/
+intruder_log/
+*.npz
+*.npy
+
+# Virtual environment & Python caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights & temporary files
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.caffemodel
+*.prototxt
+*.tmp
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
